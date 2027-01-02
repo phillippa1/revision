@@ -58,5 +58,5 @@ try:
 except ValueError as error:
     print("couldn't create it:", error)
 
-
+print(total_value_for(lipsticks))
 
